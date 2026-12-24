@@ -162,9 +162,41 @@ input,select,textarea{background:#fff}
 .mapbox .map-actions b{color:var(--navy)}
 @media(max-width:900px){.promo-arts{grid-template-columns:1fr}.promo-grid{grid-template-columns:1fr 1fr}.mapbox iframe{height:320px}}
 @media(max-width:560px){.promo-grid{grid-template-columns:1fr}}
+
+/* Comunicado horario especial fim de ano */
+.horario-especial{background:radial-gradient(700px 360px at -5% 0%,rgba(18,168,221,.55),transparent 62%),radial-gradient(700px 380px at 105% 10%,rgba(64,255,196,.40),transparent 64%),linear-gradient(120deg,#f3e3d3,#e8d5c0 45%,#dff3fd);padding:34px 0 30px;border-bottom:4px solid var(--cyan)}
+.horario-card{background:#fff;border:2px solid #cfe9f6;border-radius:26px;box-shadow:0 20px 46px rgba(6,38,77,.16);padding:30px 34px;display:grid;grid-template-columns:1.05fr 1.35fr;gap:28px;align-items:center}
+.horario-head{display:flex;gap:16px;align-items:center}
+.horario-ico{width:74px;height:74px;flex:none;border-radius:50%;background:linear-gradient(140deg,var(--navy),var(--cyan));display:flex;align-items:center;justify-content:center;box-shadow:0 12px 26px rgba(18,168,221,.35)}
+.horario-ico svg{width:40px;height:40px}
+.horario-tag{display:inline-block;background:var(--yel);color:var(--navy);font-weight:900;font-size:.76rem;letter-spacing:1.6px;text-transform:uppercase;padding:6px 13px;border-radius:999px;margin-bottom:8px}
+.horario-head h2{color:var(--navy);font-size:clamp(1.55rem,3vw,2.15rem);line-height:1.12;font-weight:900}
+.horario-head p{color:var(--mut);font-weight:600;margin-top:6px}
+.horario-datas{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.horario-data{background:var(--ice);border:2px solid #cfe9f6;border-radius:18px;padding:18px 14px;text-align:center}
+.horario-data.fechado{background:#fdecec;border-color:#f5c6c6}
+.horario-data.retorno{background:#e7f8ee;border-color:#bfe8cf}
+.horario-data b{display:block;color:var(--navy);font-size:1.28rem;line-height:1.15}
+.horario-data span{display:block;color:var(--mut);font-weight:700;font-size:.94rem;margin-top:5px}
+.horario-data.fechado b{color:#b4232a}
+.horario-cta{grid-column:1/-1;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:2px dashed #cfe9f6;padding-top:20px}
+.horario-cta p{color:var(--ink);font-weight:700}
+.horario-cta p b{color:var(--navy)}
+@media(max-width:900px){.horario-card{grid-template-columns:1fr;padding:26px 22px}.horario-datas{grid-template-columns:1fr}.horario-head{align-items:flex-start}.horario-cta{justify-content:center;text-align:center}}
 </style>
 </head>
 <body>
+<section class="horario-especial" aria-label="Comunicado importante: horário especial de fim de ano"><div class="wrap">
+<div class="horario-card">
+<div class="horario-head"><span class="horario-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 11 18-5v12L3 14v-3z"/><path d="M11.6 16.8a3 3 0 1 1-5.8-1.6"/></svg></span><div><span class="horario-tag">Comunicado importante</span><h2>Horário especial de fim de ano</h2><p>Ótica Marcelo · Campo Grande, Recife/PE</p></div></div>
+<div class="horario-datas">
+<div class="horario-data"><b>24/12</b><span>Funcionamos das 8h às 16h</span></div>
+<div class="horario-data fechado"><b>25 e 26/12</b><span>Fechado</span></div>
+<div class="horario-data retorno"><b>28/12</b><span>Retornamos das 8h às 18h</span></div>
+</div>
+<div class="horario-cta"><p>Qualquer dúvida, chama no WhatsApp <b>(81) 99875-6144</b></p><a class="btn sm" data-wpp="Olá, Marcelo! Vi o horário especial de fim de ano no site e quero atendimento.">Chamar no WhatsApp</a></div>
+</div>
+</div></section>
 <div class="topbar"><b>Black Friday até o final de dezembro</b> · multifocais de <b>R$ 350 a R$ 750</b> · Rua Doutor Machado, 888 · Campo Grande, Recife/PE</div>
 <header><div class="wrap nav">
 <a class="brand" href="#inicio"><span class="mark"><svg viewBox="0 0 100 60" fill="none" stroke="#fff" stroke-width="6"><circle cx="26" cy="34" r="17"/><circle cx="74" cy="34" r="17"/><path d="M43 30 Q50 22 57 30 M9 30 L2 18 M91 30 L98 18"/></svg></span><span><strong>ÓTICA <span>MARCELO</span></strong><small>Campo Grande · Recife/PE</small></span></a>
